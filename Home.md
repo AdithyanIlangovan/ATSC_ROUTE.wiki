@@ -5,3 +5,4 @@ Welcome to the ATSC_ROUTE wiki!
 * Known issues
 * In MSE receiver, using .init segment size to determine the precise boundary. This is ugly and hard-coded. Need to change this.
 * In MSE receiver, after playing 14 minutes. Does not loopback. Need to find a way to loopback. So that it plays the video continously non-stop.
+* Do not set the ad time to be less than or equal to 5 seconds. For some reason, it does not seem to work. Even after extensive analysis, unable to figure out why.
